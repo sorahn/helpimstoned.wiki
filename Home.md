@@ -1,5 +1,3 @@
-Welcome to the helpimstoned wiki!
-
 Lets at least try and get everything from last weekend up here.
 
 Music
