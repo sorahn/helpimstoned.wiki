@@ -7,7 +7,7 @@ Music
 
 Movies
 ------
-* [Fantastic Planet](http://www.imdb.com/title/tt0070544/) Good luck trying to find this one...
+* [Fantastic Planet](http://www.imdb.com/title/tt0070544/) Good luck trying to find this one to watch...
 
 
 TV
