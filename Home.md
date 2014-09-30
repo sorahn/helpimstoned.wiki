@@ -1,5 +1,7 @@
 Welcome to the helpimstoned wiki!
 
+Lets at least try and get everything from last weekend up here.
+
 Music
 -----
 * [Fujiya and Miagi](https://play.spotify.com/artist/0j2MwhbFTvquOBhs3LeIfU)
