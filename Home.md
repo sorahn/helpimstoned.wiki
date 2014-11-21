@@ -21,5 +21,5 @@ Food
 YouTube
 -------
 https://www.youtube.com/watch?v=oQDRD-FG7Oo (WTF Japan?)
-https://www.youtube.com/watch?v=YSZkA7rbZuQ (Maybe start at 50 seconds)
+http://mirror.ninja/44ci (Maybe start at 50 seconds)
 
