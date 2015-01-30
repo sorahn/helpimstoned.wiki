@@ -13,6 +13,8 @@ Movies
 TV
 --
 * [Rick and Morty](http://www.amazon.com/Pilot-HD/dp/B00GWEQN9U)
+* [Attack on Titan](http://www.netflix.com/WiMovie/70299043)
+* [Knights of Sidonia](http://www.netflix.com/WiMovie/70301578)
 
 Food
 ----
