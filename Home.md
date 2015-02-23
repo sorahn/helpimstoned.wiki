@@ -31,3 +31,4 @@ YouTube
 * http://vimeo.com/62232896 (j/k, this is FUCKED UP)
 * https://www.youtube.com/watch?v=XoKGhce5-08 (Bee and Puppycat, aww)
 * https://www.youtube.com/watch?v=6PyO4pMuwOE (commercial break)
+* [Короткометражка Wind от Robert Lobel, студента аниматора из Гамбурга 720(https://www.youtube.com/watch?v=NgRi8b1bk-8)
