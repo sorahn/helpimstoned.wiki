@@ -30,6 +30,7 @@ YouTube
 * http://mirror.ninja/44ci (Maybe start at 50 seconds)
 * http://vimeo.com/62232896 (j/k, this is FUCKED UP)
 * https://www.youtube.com/watch?v=XoKGhce5-08 (Bee and Puppycat, aww)
-* https://www.youtube.com/watch?v=6PyO4pMuwOE (commercial break)
+* [Everyone In Commercials Is Tripping On Acid
+](https://www.youtube.com/watch?v=6PyO4pMuwOE)
 * [Wind](https://www.youtube.com/watch?v=NgRi8b1bk-8)
 * [Fever The Ghost - SOURCE](https://www.youtube.com/watch?v=9RHFFeQ2tu4)
