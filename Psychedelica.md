@@ -5,8 +5,8 @@
 ### [Youtube Playlist](https://www.youtube.com/playlist?list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H)
 
 1. [Tool - Parabol & Parabola](https://www.youtube.com/watch?v=tvqOTjq0AjE&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=1)
-2. [Blackbird Blackbird - PURE](https://www.youtube.com/watch?v=q2D-4niMueo&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=2)
-3. [Atoms For Peace - Before Your Very Eyes](https://www.youtube.com/watch?v=ZWrUEsVrdSU&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=3)
+2. [Atoms For Peace - Before Your Very Eyes](https://www.youtube.com/watch?v=ZWrUEsVrdSU&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=3)
+3. [Blackbird Blackbird - PURE](https://www.youtube.com/watch?v=q2D-4niMueo&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=2)
 4. [Bilal - Levels](https://www.youtube.com/watch?v=qleLHf0_Swg&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=4)
 5. [Hooray For Earth - "True Loves"](https://www.youtube.com/watch?v=Mf6JCpJjdiY&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=5)
 6. [The Chemical Brothers - Let Forever Be](https://www.youtube.com/watch?v=s5FyfQDO5g0&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=6)
