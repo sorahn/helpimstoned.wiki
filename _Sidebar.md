@@ -1,3 +1,3 @@
 # Playlists
-[Psychedelica]
+[[Psychedelica|psychedelica]]
 
