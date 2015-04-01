@@ -6,7 +6,7 @@
 2. [Atoms For Peace - Before Your Very Eyes](https://www.youtube.com/watch?v=ZWrUEsVrdSU&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=3)
 3. [Blackbird Blackbird - PURE](https://www.youtube.com/watch?v=q2D-4niMueo&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=2)
 4. [Bilal - Levels](https://www.youtube.com/watch?v=qleLHf0_Swg&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=4)
-5. [Hooray For Earth - "True Loves"](https://www.youtube.com/watch?v=Mf6JCpJjdiY&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=5)
+5. [Hooray For Earth - "True Loves" (Cereal Spiller Remix)](https://www.youtube.com/watch?v=Mf6JCpJjdiY&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=5)
 6. [The Chemical Brothers - Let Forever Be](https://www.youtube.com/watch?v=s5FyfQDO5g0&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=6)
 7. [Arctic Monkeys - Do I Wanna Know?](https://www.youtube.com/watch?v=bpOSxM0rNPM&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=7)
 8. [Ori Toor - ANIMAL COLLECTIVE - "Lion in a Coma"](https://www.youtube.com/watch?v=uawaDJ-b0_k&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=8)
