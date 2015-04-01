@@ -1,9 +1,6 @@
 ![](http://i.imgur.com/s65JZqH.jpg)
 
-### [Youtube Playlist](https://www.youtube.com/playlist?list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H)
-
-### [Spotify Playlist](https://open.spotify.com/user/dascoro/playlist/1XMTc0nfFe0k2WlrryRJ7p)
-(as much of it as I could anyway...)
+#### [Youtube Playlist](https://www.youtube.com/playlist?list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H)
 
 1. [Tool - Parabol & Parabola](https://www.youtube.com/watch?v=tvqOTjq0AjE&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=1)
 2. [Atoms For Peace - Before Your Very Eyes](https://www.youtube.com/watch?v=ZWrUEsVrdSU&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=3)
@@ -23,3 +20,10 @@
 16. [Panda Bear - Boys Latin](https://www.youtube.com/watch?v=prBaZzYmQrI&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=16)
 17. [An-Ten-Nae Ft. Alice.D - Raindrops On Roses](https://www.youtube.com/watch?v=qbshYiVPWXA&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=17)
 18. [Fever The Ghost - SOURCE](https://www.youtube.com/watch?v=9RHFFeQ2tu4&list=PLPu5Zb8g1g7CGo6z0PzoGoJd7k2evPm4H&index=18)
+
+***
+
+#### [Spotify Playlist](https://open.spotify.com/user/dascoro/playlist/1XMTc0nfFe0k2WlrryRJ7p)
+(as much of it as I could anyway...)
+
+
