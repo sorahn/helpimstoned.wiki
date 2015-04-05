@@ -35,4 +35,8 @@ YouTube
 * [Wind](https://www.youtube.com/watch?v=NgRi8b1bk-8)
 * [Fever The Ghost - SOURCE](https://www.youtube.com/watch?v=9RHFFeQ2tu4)
 * [The Elephant's Garden](https://www.youtube.com/watch?v=vlUR09yRHZU)
-https://www.youtube.com/watch?v=7YdH18U2OLM
+
+
+Psychedelica 2.0 Suggestions
+* [SLUGABED - QUANTUM LEAP](https://www.youtube.com/watch?v=7YdH18U2OLM)
+* [thunderheist- jerk it](https://www.youtube.com/watch?v=kbvKUEXNaDU)
