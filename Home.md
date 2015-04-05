@@ -40,3 +40,4 @@ YouTube
 Psychedelica 2.0 Suggestions
 * [SLUGABED - QUANTUM LEAP](https://www.youtube.com/watch?v=7YdH18U2OLM)
 * [thunderheist- jerk it](https://www.youtube.com/watch?v=kbvKUEXNaDU)
+* [RATATAT - DRUGS](https://www.youtube.com/watch?v=KhrteSZXFzM)
