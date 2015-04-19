@@ -43,7 +43,7 @@ Psychedelica 2.0 Suggestions
 * [RATATAT - DRUGS](https://www.youtube.com/watch?v=KhrteSZXFzM)
 
 
-Stuff and Things (So you are less bored next time)
+## Stuff and Things (So you are less bored next time)
 // @TODO replace with amazon (or other purchase)links.
 * Cracker
 * N02
