@@ -41,3 +41,14 @@ Psychedelica 2.0 Suggestions
 * [SLUGABED - QUANTUM LEAP](https://www.youtube.com/watch?v=7YdH18U2OLM)
 * [thunderheist- jerk it](https://www.youtube.com/watch?v=kbvKUEXNaDU)
 * [RATATAT - DRUGS](https://www.youtube.com/watch?v=KhrteSZXFzM)
+
+
+Stuff and Things (So you are less bored next time)
+// @TODO replace with amazon (or other purchase)links.
+* Cracker
+* N02
+* Star Projector
+* Light Balloons
+* Other Bright colored LEDs
+* Whiteboard
+* Markers 
