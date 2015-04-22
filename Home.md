@@ -11,7 +11,8 @@ Pix
 
 Movies
 ------
-* [Fantastic Planet](http://www.imdb.com/title/tt0070544/) Daryl has this in 720p now.
+* [Fantastic Planet](http://www.imdb.com/title/tt0070544/)
+* [Fehérlófia](http://www.imdb.com/title/tt0083931/)
 
 
 TV
