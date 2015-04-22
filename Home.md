@@ -7,7 +7,7 @@ Music
 
 Pix
 ---
-* (http://panatier.com/section/403859_Ink_and_Watercolor.html)
+* [Ink and Watercolor](http://panatier.com/section/403859_Ink_and_Watercolor.html)
 
 Movies
 ------
