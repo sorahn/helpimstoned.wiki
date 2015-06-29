@@ -23,7 +23,7 @@ TV
 
 Food
 ----
-
+* Odwalla Vanilla Protein with toad and friends(Soy and dairy protein shake)
 
 YouTube
 -------
@@ -47,10 +47,12 @@ Psychedelica 2.0 Suggestions
 
 ## Stuff and Things
 (So you are less bored next time) // @TODO replace with amazon (or other purchase)links.
-* Cracker
+* Cracker (http://www.amazon.com/dp/B001U83TWW)
+* Volcano bag with valve (Load the cracker with the N02 then fill volcano bag)
 * N02
 * Star Projector
 * Light Balloons
 * Other Bright colored LEDs
 * Whiteboard
-* Markers 
+* Markers
+* Toroflux (http://www.amazon.com/Flowtoys-Toroflux-Kinetic-Spring-Toy/dp/B00A8PS25W)
