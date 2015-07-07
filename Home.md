@@ -44,6 +44,23 @@ Psychedelica 2.0 Suggestions
 * [thunderheist- jerk it](https://www.youtube.com/watch?v=kbvKUEXNaDU)
 * [RATATAT - DRUGS](https://www.youtube.com/watch?v=KhrteSZXFzM)
 
+Jonathan's Misc Youtube - Weird stuff, 
+* [Justice - Civilization](https://www.youtube.com/watch?v=SVq2yMuAMVQ)
+* [Neil deGrasse Tyson - Most Astounding Fact](https://www.youtube.com/watch?v=9D05ej8u-gU)
+* [Electro Swing / We speak no americano](https://www.youtube.com/watch?v=kDyPvrHd1lM)
+* [Science Lesson: Where do trees get their mass from?](https://www.youtube.com/watch?v=2KZb2_vcNTg)
+* [Cooking Lesson: Grilled Cheese](https://www.youtube.com/watch?v=RllWJUvrxEY)
+* [Daft Punk - Contact/Space Odyssey Mashup](https://www.youtube.com/watch?v=hSPJfMybHos)
+* [Kickstarter montage - Oh hey, I didn't see you there](https://www.youtube.com/watch?v=-iQC0Fqpq70)
+* [Timbaland - Morning after Dark](https://www.youtube.com/watch?v=25LBTSUEU0A)
+* [SNL Highlight - 28 Reasons](https://www.youtube.com/watch?v=cHXwY1_n_cY)
+* [Modestep - Feel Good](https://www.youtube.com/watch?v=3r26y--evIw)
+* [Bob Ross Remixed - Happy Little Clouds](https://www.youtube.com/watch?v=YLO7tCdBVrA)
+* [Super Viral Brothers - Hot Chocolate](https://www.youtube.com/watch?v=RHcDfQqviKM)
+* [Die Antwoord - Cookie Thumper](https://www.youtube.com/watch?v=K8nrF5aXPlQ)
+* [Night Gestalt - The Flesh is Still in Control](https://www.youtube.com/watch?v=DlTqbcsY378)
+* [Generic sexy hula hoop](https://www.youtube.com/watch?v=2BxE8yj5ihw)
+
 
 ## Stuff and Things
 (So you are less bored next time) // @TODO replace with amazon (or other purchase)links.
