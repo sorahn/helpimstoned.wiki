@@ -60,6 +60,7 @@ Jonathan's Misc Youtube - Weird stuff,
 * [Die Antwoord - Cookie Thumper](https://www.youtube.com/watch?v=K8nrF5aXPlQ)
 * [Night Gestalt - The Flesh is Still in Control](https://www.youtube.com/watch?v=DlTqbcsY378)
 * [Generic sexy hula hoop](https://www.youtube.com/watch?v=2BxE8yj5ihw)
+* [Scishow Lesson: Why am I hallucinating?](https://www.youtube.com/watch?v=0sB9sTz_gyU)
 
 
 ## Stuff and Things
