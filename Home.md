@@ -13,7 +13,7 @@ Movies
 ------
 * [Fantastic Planet](http://www.imdb.com/title/tt0070544/)
 * [Fehérlófia](http://www.imdb.com/title/tt0083931/)
-
+* [Dwegons and Leprechauns](http://www.imdb.com/title/tt1134666/)
 
 TV
 --
