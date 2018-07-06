@@ -40,7 +40,7 @@
 * project teams detest weekly progress reporting because it so vividly manifests their lack of progress.
 
 ## hunt's law of suspense.
-* if any work has a suspense date on it, that work will be completed as close to teh suspense date as possible, regardless of how far in advance it was programmed.
+* if any work has a suspense date on it, that work will be completed as close to the suspense date as possible, regardless of how far in advance it was programmed.
 
 ## civilization advances by extending the number of important operations which we can do without thinking of them.
 
@@ -56,7 +56,7 @@
 * we won't have personal computing until we can get them little and talking.
 
 ## wain's conclusion
-* the only people making money these days are teh ones who sell computer paper.
+* the only people making money these days are the ones who sell computer paper.
 
 ## first computer axiom
 * when putting it into memory, remember where you put it.
@@ -73,7 +73,7 @@
 * if one knows what the task is, and there is a time limit allowed for the completion of the task, then one cannot guess how much it will cost.
 * if the teim and resoucres are clearly defined, then it is impossible to know what part of the program will be performed.
 * if you are given a clearly defined program goal, and a definite amount of money which has been calculated to be necessary for the compltion of the task, one cannot predict if and when the goal will be reached.
-* if one is lucky enough and can accurately define all three measurements, then what one deals with is not in teh realm of programming
+* if one is lucky enough and can accurately define all three measurements, then what one deals with is not in the realm of programming
 
 ## gallios's revelation.
 * if you put tomfoolery in a computer nothing come out but tomfoolery.  but this tomfoolery, having passed through a very expensive machine, is somehow ennobled and none dare criticize it.
