@@ -81,6 +81,7 @@
 ## bradley's bromide
 * if computers get too powerful, we can organize them into a committee - that will do them in.
 
+---
 
 ### transcribed from images:
 ![](https://i.imgur.com/OLxuRoV.jpg)
