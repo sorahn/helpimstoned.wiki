@@ -1,5 +1,5 @@
 ## laws of computer programming
-* any given program, wuyen running, is obsolete.
+* any given program, when running, is obsolete.
 * if a program is useless, it will have to be documented.
 * if a program is useful, it will have to be changed.
 * any program will expand to fill all available memory.
